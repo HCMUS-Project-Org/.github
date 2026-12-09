@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://www.hcmus.edu.vn/images/logo_KHTN_WEB.png" alt="icon"></img>
+  <img style="width: 200px;" src="https://hcmus.edu.vn/wp-content/uploads/2023/04/Logo-chinh-e1681638380305.png" alt="icon"></img>
   <br>
   <b>HCMUS Project Org.</b>
 </h1>
